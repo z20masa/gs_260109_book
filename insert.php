@@ -3,13 +3,22 @@
 ini_set('display_errors', 1);
 error_reporting(E_ALL);
 
+
+$db_name = '';       // データベース名
+$db_host = '';       // DBホスト
+$db_id   = '';       // ユーザー名(さくらサーバはDB名と同一)
+$db_pw   = '';       // パスワードxamppはパスワード無し
+
+
+
+
 //1. POSTデータ取得
 $book_name = $_POST["book_name"];
 $author = $_POST["author"];
 $rating = $_POST["rating"];
 $url = $_POST["url"];
 $book_content = $_POST["book_content"];
-$date = $_POST["date"];
+// $date = $_POST["date"];
 
 //2. DB接続します
 try {

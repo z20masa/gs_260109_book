@@ -1,5 +1,5 @@
 # ①課題名
-My BOOK Memo
+My BOOK Memo（再提出）
 
 ## ②課題内容（どんな作品か）
 - 以下の情報を登録
@@ -11,7 +11,7 @@ My BOOK Memo
      - 登録日時 
 
 ## ③アプリのデプロイURL
-デプロイしている場合はURLを記入（任意）
+https://gs-snowboar58.sakura.ne.jp/book/index.php
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - ID: -
